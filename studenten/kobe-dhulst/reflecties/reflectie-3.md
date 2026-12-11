@@ -13,3 +13,6 @@ Het is geen meting, maar een berekening: 40 − 8 − 9 = 23 s.
 Redelijk zeker. Het zwakste stuk is de 8 s, want die is maar op 1 mail gemeten. Ik heb daarna nog andere mails nagekeken en dat voelde ongeveer even snel, maar ik heb het niet getimed. Ook de 23 van 30 is maar 1 run op 30 mails.
 
 Als nakijken 16 s zou zijn, win ik nog 15 s per mail. Mijn advies blijft dan ja, want het is nog steeds winst. Nee wordt het pas als de winst bijna 0 is of als meer dan 33 procent fout zou zijn.
+
+## Update 11 december
+Mijn 23 s winst gaat ervan uit dat de tool vanzelf in mijn mailbox sorteert ("draaien 0 s"). Dat heb ik vandaag getest: het kan niet, want Artevelde heeft de Claude-koppeling uitgeschakeld. Met copy-paste verlies ik tijd (57 s tegen 40 s met de hand). Mijn advies wordt: ja, maar alleen als Artevelde de koppeling toelaat. Tot dan niet.
