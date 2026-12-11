@@ -15,4 +15,4 @@ Redelijk zeker. Het zwakste stuk is de 8 s, want die is maar op 1 mail gemeten. 
 Als nakijken 16 s zou zijn, win ik nog 15 s per mail. Mijn advies blijft dan ja, want het is nog steeds winst. Nee wordt het pas als de winst bijna 0 is of als meer dan 33 procent fout zou zijn.
 
 ## Update 11 december
-Mijn 23 s winst gaat ervan uit dat de tool vanzelf in mijn mailbox sorteert ("draaien 0 s"). Dat heb ik vandaag getest: het kan niet, want Artevelde heeft de Claude-koppeling uitgeschakeld. Met copy-paste verlies ik tijd (57 s tegen 40 s met de hand). Mijn advies wordt: ja, maar alleen als Artevelde de koppeling toelaat. Tot dan niet.
+Mijn 23 s winst gaat ervan uit dat de tool vanzelf in mijn mailbox sorteert ("draaien 0 s"). Dat heb ik vandaag getest: het kan niet, want Artevelde heeft de Claude-koppeling uitgeschakeld. Met copy-paste verlies ik tijd (57 s tegen 40 s met de hand). Mijn advies in de memo: nee, ik zou mijn tool nu niet gebruiken. Als de tool wel automatisch zou kunnen draaien, zou ik het wel gebruiken. Ik verwacht niet dat Artevelde de koppeling met Claude zal toelaten.
